@@ -1,0 +1,9 @@
+ano,dimensao,modalidade,uf_valida,linhas,ingressantes,ausentes_ingressantes,concluintes,ausentes_concluintes
+2011,1,1,True,29699,1927778.0,0,871082.0,0
+2011,2,2,True,26991,431631.0,0,151629.0,0
+2011,3,2,False,1047,,1047,,1047
+2024,1,1,True,34824,1663040.0,0,729246.0,0
+2024,2,2,False,9,40.0,0,0.0,0
+2024,2,2,True,673747,3346076.0,0,604269.0,0
+2024,3,2,False,11319,0.0,0,0.0,0
+2024,4,2,False,450,1457.0,0,473.0,0

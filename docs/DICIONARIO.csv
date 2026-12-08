@@ -1,0 +1,34 @@
+variavel,descricao,unidade,ausentes
+uf,Sigla da UF do registro territorial do curso,categoria/ano,0
+ingressantes,Contagem do fluxo educacional: ingressantes,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+matriculados,Contagem do fluxo educacional: matriculados,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+concluintes,Contagem do fluxo educacional: concluintes,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+ingressantes_brancos,Contagem do fluxo educacional: ingressantes brancos,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+ingressantes_pretos,Contagem do fluxo educacional: ingressantes pretos,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+ingressantes_pardos,Contagem do fluxo educacional: ingressantes pardos,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+ingressantes_cor_nao_declarada,Contagem do fluxo educacional: ingressantes cor nao declarada,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+concluintes_brancos,Contagem do fluxo educacional: concluintes brancos,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+concluintes_pretos,Contagem do fluxo educacional: concluintes pretos,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+concluintes_pardos,Contagem do fluxo educacional: concluintes pardos,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+concluintes_cor_nao_declarada,Contagem do fluxo educacional: concluintes cor nao declarada,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+ano,Ano do Censo da Educação Superior,categoria/ano,0
+escopo,superior: níveis 1/2; graduacao: nível 1,categoria/ano,0
+ingressantes_pp,Contagem do fluxo educacional: ingressantes pp,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+concluintes_pp,Contagem do fluxo educacional: concluintes pp,"pessoas/registros de vínculo, não indivíduos deduplicados",0
+ano_populacao,Ano censitário do denominador: 2010 ou 2022,categoria/ano,0
+pop_18_25,População residente de 18 a 25 anos,pessoas,0
+pop_brancos_18_25,População branca residente de 18 a 25 anos,pessoas,0
+pop_pretos_18_25,População preta residente de 18 a 25 anos,pessoas,0
+pop_pardos_18_25,População parda residente de 18 a 25 anos,pessoas,0
+pop_pp_18_25,População preta e parda residente de 18 a 25 anos,pessoas,0
+nome_uf,Nome da UF,categoria/ano,0
+regiao,Grande região,categoria/ano,0
+acesso_relativo,Ingressantes do grupo / população de referência do mesmo grupo × 10.000,por 10 mil residentes de 18–25,0
+conclusao_agregada_pct,Concluintes do grupo / ingressantes do mesmo grupo e ano × 100,%,0
+acesso_relativo_brancos,Ingressantes do grupo / população de referência do mesmo grupo × 10.000,por 10 mil residentes de 18–25,0
+conclusao_agregada_brancos_pct,Concluintes do grupo / ingressantes do mesmo grupo e ano × 100,%,0
+acesso_relativo_pp,Ingressantes do grupo / população de referência do mesmo grupo × 10.000,por 10 mil residentes de 18–25,0
+conclusao_agregada_pp_pct,Concluintes do grupo / ingressantes do mesmo grupo e ano × 100,%,0
+diferencial_racial_conclusao_pp,Conclusão agregada de pretos/pardos menos conclusão agregada de brancos,p.p.,0
+ingressantes_cor_nao_declarada_pct,Fração de não declaração racial no fluxo indicado × 100,%,0
+concluintes_cor_nao_declarada_pct,Fração de não declaração racial no fluxo indicado × 100,%,0

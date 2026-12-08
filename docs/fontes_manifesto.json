@@ -1,0 +1,32 @@
+[
+  {
+    "arquivo": "tabela9606(9).csv",
+    "bytes": 141461,
+    "sha256": "5b80596bc15816a4dd8cb493877ff0580060869ac0d2efb1b7d69b0a28e99173"
+  },
+  {
+    "arquivo": "tabela9605(8).csv",
+    "bytes": 10239,
+    "sha256": "370273867453590b43eb16be31e14cd8d235993d0e32741d45bdd79ef7169525"
+  },
+  {
+    "arquivo": "MICRODADOS_CADASTRO_CURSOS_2011(20261208-194058).CSV",
+    "bytes": 33581817,
+    "sha256": "7d74a0a39c7270b6ba61ea62ef319672663f59fcd9759eaaad6cbc4dd72edd36"
+  },
+  {
+    "arquivo": "MICRODADOS_CADASTRO_IES_2011(20261208-194046).CSV",
+    "bytes": 891148,
+    "sha256": "d7af2183a1315d1224a2dffee01b5468083d8fca26f7aadd08ebdda097147711"
+  },
+  {
+    "arquivo": "MICRODADOS_CADASTRO_CURSOS_2024(20261208-194213).CSV",
+    "bytes": 452844981,
+    "sha256": "e5033b7713560f199648ab18fd62b7afbf4a68d90bd70d79cc946906f0c0d228"
+  },
+  {
+    "arquivo": "MICRODADOS_ED_SUP_IES_2024(20261208-194047).CSV",
+    "bytes": 1000086,
+    "sha256": "aaa37fb9433d005686616bb9e48c5d7083526fdcc171973e787eed35a2ee349d"
+  }
+]

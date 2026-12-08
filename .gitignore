@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.RData
+.Rhistory
+.RDataTmp*
+.Rproj.user/
+.env
+.env.*
+data/raw/*
+!data/raw/README.md
+*.tmp
+.DS_Store

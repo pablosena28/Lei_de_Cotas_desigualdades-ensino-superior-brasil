@@ -1,0 +1,50 @@
+[
+  {
+    "arquivo": "Indicadores de acesso e conclusao(7).R",
+    "bytes": 25689,
+    "sha256": "4a44a699ae1fd7c1d690237f48f412c4377973d1b1e837dbf136581cef6bd145"
+  },
+  {
+    "arquivo": "base_uf_2011_2024(8).csv",
+    "bytes": 18898,
+    "sha256": "4c91d3fc42b2befb413706fae0738f7d2c209b03cabbd3dc774d919ffa120e52"
+  },
+  {
+    "arquivo": "base_uf_2011_2024(8).xlsx",
+    "bytes": 45271,
+    "sha256": "7b84529a7dcdd410ca4ac71d3a3927402a2e80e73a505ca53fe3df329d5bc95f",
+    "abas": [
+      "Base_Final_UF",
+      "Cursos_2011_UF",
+      "Cursos_2024_UF",
+      "IES_2011_UF",
+      "IES_2024_UF",
+      "Ranking_Ganho_Geral",
+      "Ranking_Ganho_Racial",
+      "Resumo_Regional",
+      "Dicionario_Notas",
+      "Diagnostico"
+    ]
+  },
+  {
+    "arquivo": ".RData(4)",
+    "bytes": 1036906,
+    "sha256": "e709b79304739c411234053ff31a1ea325f28b60f90c6732cfb19c3bfe89ddd3",
+    "objetos_identificados": 64
+  },
+  {
+    "arquivo": ".RDataTmp(2)",
+    "bytes": 37519360,
+    "sha256": "fff7238a657b131bdba60cb22697bb431421f904f54731cc2d0fffa3fcc52a70"
+  },
+  {
+    "arquivo": ".Rhistory(20261208-194034)",
+    "bytes": 18942,
+    "sha256": "91f0f8f08a8c37c510abe64cb9886346e828de467de9be4452c892bba6e7f35d"
+  },
+  {
+    "arquivo": "Analise multivariada(9).Rproj",
+    "bytes": 218,
+    "sha256": "aa1bb6b4e0ed0325d1e781f5b6eacf7549b809566866accf8ca605331d136816"
+  }
+]
